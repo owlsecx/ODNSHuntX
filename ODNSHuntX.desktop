@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ODNSHuntX
+GenericName=DNSSEC Audit & Subdomain Discovery
+Comment=DNSSEC chain audit, CAA/DS/DNSKEY validation, cloud detection & advanced subdomain discovery — not a basic enumerator
+Exec=ODNSHuntX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=ORecon;
+Keywords=dnssec;dns;caa;subdomain;audit;odnshuntx;recon;
+StartupNotify=true
