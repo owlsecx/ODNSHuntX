@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "odnshuntx"
-version = "1.1"
+version = "1.0"
 description = "DNSSEC chain audit & advanced subdomain discovery — DS/DNSKEY/RRSIG/NSEC3/CAA scoring, wildcard & zone-transfer checks, cloud detection, HTTP probe"
 readme = "README.md"
 requires-python = ">=3.8"

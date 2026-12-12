@@ -18,7 +18,7 @@ def banner():
   ╚═════╝ ╚═════╝ ╚═╝  ╚══╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚══╝   ╚═╝   ╚═╝  ╚═╝
 """, C.CYAN))
     print(color("   DNSSEC Chain Audit · CAA · DS/DNSKEY · Subdomain Discovery  ", C.BOLD + C.MAGENTA) +
-          color("v1.1", C.ORANGE + C.BOLD))
+          color("v1.0", C.ORANGE + C.BOLD))
     print(color("   DNSSEC-first · CAA · DS/DNSKEY/RRSIG · Cloud · ZoneXfer · HTTP", C.DIM))
     print()
     dc = C.GREEN if DNS_OK else C.RED

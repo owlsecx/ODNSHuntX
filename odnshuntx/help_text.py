@@ -25,7 +25,7 @@ def show_help():
               " " * max(pad, 0) + color("║", C.CYAN))
 
     print(color("╔" + "═" * (W-2) + "╗", C.CYAN))
-    hdr("  ODNSHuntX v1.1 — DNSSEC Audit Help")
+    hdr("  ODNSHuntX v1.0 — DNSSEC Audit Help")
     hline()
     eline()
     hdr("  MODULES")

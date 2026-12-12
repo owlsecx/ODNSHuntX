@@ -8,7 +8,7 @@
 # modules, and JSON/CSV/TXT/HTML reports. Needs dnspython (requests
 # optional for HTTP probing).
 
-__version__ = "v1.1"
+__version__ = "v1.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-3.0"
